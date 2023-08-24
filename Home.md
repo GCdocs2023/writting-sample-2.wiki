@@ -1,3 +1,11 @@
+# Table of contents
+
+1.[My Topic Title](#Heading-1)
+
+2.[My topic subtitle](#this-my-email-for-contact)
+
+
+
 # Heading 1
 
 
@@ -18,7 +26,7 @@ Here is my text.
 
 
 
-### Heading 3
+### This my Email for contact
 
 Welcome to the writting-sample-2 wiki!
 
