@@ -1,9 +1,6 @@
-# Table of contents
-
-1.[My Topic Title](#Heading-1)
-
-2.[My topic subtitle](#this-my-email-for-contact)
-
+# Table of Contents
+1. [My Topic Title](#My-Topic-Title)
+2. [My topic subtitle](#my-topic-subtitle)
 
 
 # Heading 1
