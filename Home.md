@@ -19,3 +19,5 @@ Here is my text.
 ### Heading 3
 
 Welcome to the writting-sample-2 wiki!
+
+[jordan.stanchev@jpdocu.com](jordan.stanchev@jpdocu.com)
