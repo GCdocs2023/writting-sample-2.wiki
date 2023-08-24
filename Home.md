@@ -8,6 +8,7 @@
 
 # Heading 1
 
+![image](https://github.com/GCdocs2023/writting-sample-2/assets/142993269/c0fc7797-b541-44b5-9f9f-c9c08c8bab10)
 
 Here is my text. 
 
