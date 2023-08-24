@@ -10,6 +10,12 @@
 
 ![image](https://github.com/GCdocs2023/writting-sample-2/assets/142993269/c0fc7797-b541-44b5-9f9f-c9c08c8bab10)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=lEOM5oh9ilY">
+         <img src="https://img.youtube.com/vi/lEOM5oh9ilY/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 Here is my text. 
 
 | col1 | col2| col3 |
