@@ -16,6 +16,8 @@ Here is my text.
 
 ## Heading 2
 
+
+
 ### Heading 3
 
 Welcome to the writting-sample-2 wiki!
